@@ -1,10 +1,10 @@
 {
   "index_last_date": "2026-12-31",
   "index_rows": 649,
-  "updated_at": "2027-01-01T03:49:21+08:00",
+  "updated_at": "2027-01-02T03:47:44+08:00",
   "etf_last_date": "2026-12-31",
   "etf_rows": 649,
-  "last_pipeline_at": "2027-01-01T03:49:21+08:00",
+  "last_pipeline_at": "2027-01-02T03:47:44+08:00",
   "io_rows": 649,
   "common_rows": 649,
   "io_update_error": "",
